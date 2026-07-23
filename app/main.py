@@ -7,6 +7,11 @@ import plotly.express as px
 import streamlit as st
 
 sys.path.append(os.path.dirname(__file__))
+
+DB_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "sales.db")
+if not os.path.exists(DB_PATH):
+    import generate_data  # noqa: F401  (running this module builds data/sales.db)
+
 from nlq import answer_question, get_connection
 from forecast import backtest_and_forecast, all_categories
 from report import build_summary_pdf
