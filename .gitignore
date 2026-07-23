@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/sales.db
+data/sales_transactions.csv
+.env
+venv/
+.streamlit/secrets.toml
